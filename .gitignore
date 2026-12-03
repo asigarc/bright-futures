@@ -1,0 +1,23 @@
+# Archivos compilados y Gradle
+*.iml
+.gradle/
+/local.properties
+/build/
+/app/build/
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Credenciales privadas de Firebase
+app/google-services.json
+
+# IDEs y logs de errores
+.idea/
+.kotlin/
+.vscode/
+hs_err_pid*.log
+replay_pid*.log
+
+# Sistema operativo
+.DS_Store
+Thumbs.db

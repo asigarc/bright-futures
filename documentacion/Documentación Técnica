@@ -1,0 +1,65 @@
+Documentación Técnica – Francés en Acción 
+1. Introducción 
+Francés en Acción es una aplicación móvil educativa destinada al aprendizaje del 
+francés para hispanohablantes.
+  
+Permite a los usuarios: 
+  • practicar la conjugación de los verbos franceses, 
+  • realizar ejercicios de comprensión escrita (Verdadero/Falso, selección múltiple), 
+  • practicar la comprensión oral a través de frases interactivas, 
+  • seguir su progreso mediante un sistema de gamificación que incluye puntos, medallas y desafíos. 
+    
+Objetivos principales: 
+  • Fomentar un aprendizaje autónomo y constante. 
+  • Proporcionar una experiencia lúdica y motivadora mediante la gamificación. 
+  • Garantizar una interfaz clara, ergonómica y atractiva para todos los usuarios. 
+    
+Tecnologías principales: 
+  • Lenguaje de programación: Kotlin 
+  • Definición de interfaces: XML 
+  • IDE: Android Studio 
+  • Control de versiones: Git / GitHub 
+2. Arquitectura del proyecto 
+El proyecto sigue una arquitectura MVC (Modelo-Vista-Controlador), adaptada a 
+aplicaciones Android modernas: 
+  • Modelo (Model): gestiona los datos de la aplicación, como preguntas, puntuaciones y medallas. Puede incluir almacenamiento local o estructuras de 
+  datos para seguir el progreso del usuario. 
+  • Vista (View / XML): define los layouts y componentes gráficos (botones, listas, textos, sonidos). 
+  • Controlador (Controller / Kotlin): agrupa las Activities y Fragments, que coordinan la lógica de la aplicación y las interacciones del usuario.
+    
+Esta arquitectura permite separar claramente la lógica de negocio de la interfaz, 
+facilitando el mantenimiento y la evolución del proyecto. 
+3. Tecnologías y herramientas utilizadas 
+Lenguaje principal: Kotlin 
+Interfaz: XML (layouts, estilos, recursos gráficos) 
+IDE:Android Studio  
+Diseño UI/UX:Figma para prototipos y feedback del cliente 
+Control de versiones: Git / GitHub 
+Build & Optimización:Gradle / ProGuard para reducir el tamaño del código y mejorar el rendimiento 
+
+Funciones principales: 
+  • Minificación: eliminación de clases y métodos no utilizados. 
+  • Optimización: mejora ligera del rendimiento y reducción del tamaño final de la aplicación.
+    
+4. Diseño UI/UX 
+El diseño de la aplicación se encuentra actualmente en fase de prototipado: 
+  • Las pantallas se han realizado en Figma con dos propuestas gráficas diferentes. 
+  • Este enfoque permite al cliente comparar y elegir la versión que mejor se adapte a sus expectativas. 
+  • Una vez validada, la versión elegida se refinará para garantizar una interfaz coherente y funcional. 
+    
+El objetivo es crear una experiencia intuitiva, donde los usuarios puedan navegar fácilmente entre los ejercicios y seguir su progreso de manera clara y 
+motivadora. 
+  
+5. Instalación y ejecución 
+Requisitos previos: 
+  • Android Studio 2023 o superior 
+  • SDK Android 8.0 (API 26) o superior 
+  • Git instalado 
+El proyecto puede abrirse directamente en Android Studio, compilarse y ejecutarse en un emulador o un dispositivo Android físico. 
+No requiere configuraciones adicionales para probar la interfaz y las funcionalidades iniciales. 
+6. Limitaciones y mejoras previstas 
+  • Implementación completa de la lógica de gamificación: cálculo de puntos, asignación de medallas y seguimiento de desafíos. 
+  • Ejercicios de comprensión oral con integración de archivos de audio y feedback interactivo. 
+  • Almacenamiento del progreso del usuario (local o en la nube) para seguimiento a largo plazo. 
+  • Optimización general de la aplicación y corrección de posibles errores. 
+  • Posibilidad de agregar notificaciones y recordatorios para fomentar la práctica regular.
